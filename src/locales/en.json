@@ -1,0 +1,31 @@
+{
+  "app": {
+    "title": "Local Hire",
+    "tagline": "Local Hiring Made Simple"
+  },
+  "nav": {
+    "home": "Home",
+    "jobs": "Jobs",
+    "post_job": "Post Job",
+    "login": "Login",
+    "profile": "Profile"
+  },
+  "roles": {
+    "employer": "Employer",
+    "worker": "Worker"
+  },
+  "common": {
+    "loading": "Loading...",
+    "error": "Something went wrong",
+    "submit": "Submit",
+    "cancel": "Cancel"
+  },
+  "home": {
+    "employer_title": "For Employers",
+    "employer_desc": "Post jobs easily and find local workers quickly.",
+    "employer_cta": "Post a Job",
+    "worker_title": "For Workers",
+    "worker_desc": "Find jobs in your area and apply instantly.",
+    "worker_cta": "Find Jobs"
+  }
+}
